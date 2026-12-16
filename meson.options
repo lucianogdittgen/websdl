@@ -1,0 +1,4 @@
+option('library', type : 'boolean', value : true,
+  description : 'Build and install libwebsdl (the Engine)')
+option('launcher', type : 'boolean', value : true,
+  description : 'Build and install websdl-launcher')
